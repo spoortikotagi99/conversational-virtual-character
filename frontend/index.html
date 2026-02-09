@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversational Virtual Character</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lottie -->
+  <script src="https://unpkg.com/lottie-web@5.12.2/build/player/lottie.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Animated Avatar -->
+  <div id="avatar"></div>
+
+  <!-- Chat Area -->
+  <div class="chat-box" id="chatBox">
+    <div class="bot">Hi! 👋 I’m your virtual assistant. Talk to me 😊</div>
+  </div>
+
+  <!-- Input -->
+  <div class="input-area">
+    <input
+      type="text"
+      id="userInput"
+      placeholder="Type anything..."
+      onkeydown="if(event.key==='Enter') sendMessage()"
+    >
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
